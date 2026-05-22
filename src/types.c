@@ -155,5 +155,7 @@ b2DebugDraw b2DefaultDebugDraw( void )
 	draw.jointScale = 1.0f;
 	draw.drawShapes = true;
 
+	draw.internalValue = B2_SECRET_COOKIE;
+
 	return draw;
 }

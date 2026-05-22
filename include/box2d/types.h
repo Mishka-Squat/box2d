@@ -1440,6 +1440,9 @@ typedef struct b2DebugDraw
 
 	/// User context that is passed as an argument to drawing callback functions
 	void* context;
+
+	/// Used internally to detect a valid definition. DO NOT SET.
+	int internalValue;
 } b2DebugDraw;
 
 /// Use this to initialize your drawing interface. This allows you to implement a sub-set

@@ -1095,6 +1095,8 @@ static bool DrawQueryCallback( int proxyId, uint64_t userData, void* context )
 // solution: display order by shape id modulus 3, keep 3 buckets in GLSolid* and flush in 3 passes.
 void b2World_Draw( b2WorldId worldId, b2DebugDraw* draw )
 {
+	B2_CHECK_DEF( draw );
+
 	b2World* world = b2GetWorldFromId( worldId );
 	B2_ASSERT( world->locked == false );
 	if ( world->locked )
